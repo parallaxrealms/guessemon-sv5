@@ -1,7 +1,6 @@
 <script lang="ts">
 	import LightSwitch from '$lib/components/LightSwitch.svelte';
 	import '../app.css';
-	import { base } from '$app/paths';
 	import { ModeWatcher } from 'mode-watcher';
 	import HowToPlay from '$lib/components/HowToPlay.svelte';
 	let { children } = $props();
@@ -41,13 +40,12 @@
 					</a>
 				</span>
 				<span class="ml-2">
-					Powered by Satori Digital
-					<a href="http://www.satoridigital.io">
-						<img
-							src="{base}/satori-logo.png"
-							class="w-8 h-8 mx-1 mb-1 inline"
-							alt="satori logo"
-						/>
+					Powered by
+					<a
+						href="https://www.parallaxandpixel.com"
+						class="text-blue-500 dark:text-blue-400 hover:underline"
+					>
+						Parallax&amp;Pixel
 					</a>
 				</span>
 			</div>
