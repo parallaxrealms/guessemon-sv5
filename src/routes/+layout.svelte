@@ -1,6 +1,7 @@
 <script lang="ts">
 	import LightSwitch from '$lib/components/LightSwitch.svelte';
 	import '../app.css';
+	import { base } from '$app/paths';
 	import { ModeWatcher } from 'mode-watcher';
 	import HowToPlay from '$lib/components/HowToPlay.svelte';
 	let { children } = $props();
@@ -43,7 +44,7 @@
 					Powered by Satori Digital
 					<a href="http://www.satoridigital.io">
 						<img
-							src="/satori-logo.png"
+							src="{base}/satori-logo.png"
 							class="w-8 h-8 mx-1 mb-1 inline"
 							alt="satori logo"
 						/>
